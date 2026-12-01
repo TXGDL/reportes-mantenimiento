@@ -105,7 +105,7 @@ function pantallaSeccion(sec, nombre) {
 function filaFoto(s) {
   const d = document.createElement('div'); d.className = 'slot'; d.dataset.slot = s.id;
   const botones = s.origen === 'drive'
-    ? '<button class="chico drv">📁 Elegir de Drive</button><button class="chico sec gal">📱 Del celular</button>'
+    ? '<button class="chico drv">📁 Elegir de Drive</button><button class="chico sec gal">📱 Del celular (galería)</button>'
     : '<button class="chico cam">📷 Cámara</button><button class="chico sec gal">🖼 Galería</button>';
   d.innerHTML = `<div class="mini"><span>Sin foto</span></div><div class="info"><div class="et"></div><div class="num"></div>
     <div class="hint"></div><div class="bots">${botones}</div>

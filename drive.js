@@ -80,7 +80,7 @@ const Drive = (() => {
       const png = await pdfAImagen(await resp.arrayBuffer());
       return { bytes: png, tipo: 'image/png', nombre: doc.name || '', carpetaId: doc.parentId || '' };
     }
-    if (!/^image\//.test(tipo)) throw new Error(`El archivo "${doc.name || ''}" no es una imagen ni un PDF.`);
+    if (!/^image\//.test(tipo)) throw new Error(`El archivo "${doc.name || ''}" no es una imagen ni un PDF. Si es un Word, guárdalo como PDF (Archivo → Guardar como → PDF) o tómale una captura, y vuelve a elegirlo.`);
     return { bytes: await resp.arrayBuffer(), tipo, nombre: doc.name || '', carpetaId: doc.parentId || '' };
   }
   // Convierte la primera página de un PDF en una imagen PNG (con pdf.js, que se carga solo cuando hace falta)
